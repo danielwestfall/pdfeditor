@@ -1,0 +1,3 @@
+A sample alt text 1
+Another ALT 2
+Final alt 3

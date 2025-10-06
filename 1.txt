@@ -1,0 +1,84 @@
+PDF/UA Compliance Analysis Report
+==================================================
+
+Generated: 2025-10-05 21:08:05
+Analyzed: 49 PDF files
+
+Individual File Scores:
+------------------------------
+
+6411-en fr es-1217839_E.pdf: 52.0%
+Forms: 0, Figures: 168
+
+Accessible-Games-Initiative-Tags-and-Criteria-March-2025.pdf: 80.0%
+Forms: 0, Figures: 0
+
+assessment.pdf: 46.5%
+Forms: 30, Figures: 4
+
+assessment1.pdf: 46.5%
+Forms: 30, Figures: 4
+
+Cover Letter.pdf: 70.0%
+Forms: 0, Figures: 0
+
+CPACC Certification Exam Purchase Confirmation.pdf: 54.0%
+Forms: 0, Figures: 1
+
+CPACCBoK.pdf: 58.0%
+Forms: 0, Figures: 84
+
+CPWANovDec2024-Cert(24).pdf: 62.0%
+Forms: 0, Figures: 7
+
+Daniel Resume.pdf: 54.0%
+Forms: 0, Figures: 2
+
+DanielWestfallResume.pdf: 76.0%
+Forms: 0, Figures: 0
+
+DanielWestfall_CoverLetter.pdf: 76.0%
+Forms: 0, Figures: 0
+
+DanielWestfall_Resume.pdf: 54.0%
+Forms: 0, Figures: 4
+
+Document.pdf: 58.0%
+Forms: 0, Figures: 1
+
+DW-Cover_Letter.pdf: 70.0%
+Forms: 0, Figures: 0
+
+DWCoverLetter.pdf: 70.0%
+Forms: 0, Figures: 0
+
+edited_assessment (1).pdf: 46.5%
+Forms: 30, Figures: 4
+
+edited_assessment (2).pdf: 54.5%
+Forms: 30, Figures: 4
+
+edited_assessment.pdf: 46.5%
+Forms: 30, Figures: 4
+
+edited_document (1).pdf: 46.5%
+Forms: 30, Figures: 4
+
+edited_document.pdf: 46.5%
+Forms: 30, Figures: 4
+
+
+Summary Statistics:
+--------------------
+Average Compliance Score: 58.4%
+High Compliance (≥80%): 8 files
+Needs Significant Work (<50%): 0 files
+
+
+Recommendations:
+--------------------
+1. Prioritize files with forms and figures for manual review
+2. Ensure all images have descriptive alt text
+3. Verify form fields have proper labels and tooltips
+4. Add document metadata (title, author, language)
+5. Enable PDF/UA tagging for enhanced accessibility

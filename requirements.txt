@@ -1,0 +1,19 @@
+# Core PDF processing
+PyMuPDF>=1.23.0
+pikepdf>=8.0.0
+
+# Image processing
+Pillow>=10.0.0
+
+# GUI framework
+customtkinter>=5.2.0
+
+# Excel export support
+openpyxl>=3.1.0
+
+# Testing framework
+pytest>=7.4.0
+
+# Optional: Enhanced functionality
+# python-dateutil>=2.8.0  # For advanced date handling
+# reportlab>=4.0.0        # For PDF generation (if needed)

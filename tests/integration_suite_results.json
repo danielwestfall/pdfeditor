@@ -1,0 +1,502 @@
+{
+  "created_files": [
+    "C:\\Users\\clean\\Desktop\\upgrade\\tests\\dummy_presets.txt",
+    "C:\\Users\\clean\\Desktop\\upgrade\\tests\\dummy_alt_prep.xlsx"
+  ],
+  "alt_text_test": {
+    "loaded_count": 3,
+    "processed_count": 3,
+    "xlsx_rows": 1,
+    "applied": 0,
+    "updated_in_elements": 1,
+    "saved_path": "C:\\Users\\clean\\AppData\\Local\\Temp\\test_alt_saved_test_image_only.pdf"
+  },
+  "form_test": {
+    "found": true,
+    "path": "C:\\Users\\clean\\Desktop\\upgrade\\assessment.pdf",
+    "orig_form_label": "Name",
+    "changed": true,
+    "saved_path": "C:\\Users\\clean\\AppData\\Local\\Temp\\form_test_assessment.pdf"
+  },
+  "metadata_test": {
+    "title_saved": "Kindergarten Pre-Assessment Quiz  [TEST_META]",
+    "expected_suffix": "[TEST_META]",
+    "ok": true,
+    "saved_path": "C:\\Users\\clean\\AppData\\Local\\Temp\\meta_test_edited_document.pdf"
+  },
+  "profile_slow": {
+    "pikepdf_open_seconds": 0.7496786000010616,
+    "fitz_open_seconds": 0.4721119000005274,
+    "extract_ok": true,
+    "pages": 1003,
+    "elements": 208,
+    "extract_seconds": 2.3777458000004117,
+    "path": "C:\\Users\\clean\\Desktop\\upgrade\\ISO_32000-2-2020_sponsored.pdf"
+  },
+  "full_run": [
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\6411-en fr es-1217839_E.pdf",
+      "size": 15177779,
+      "extract_seconds": 0.05391319999944244,
+      "pages": 80,
+      "total_elements": 168,
+      "types": {
+        "figure": 168
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Accessible-Games-Initiative-Tags-and-Criteria-March-2025.pdf",
+      "size": 1575399,
+      "extract_seconds": 0.487554999999702,
+      "pages": 50,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\assessment.pdf",
+      "size": 1461477,
+      "extract_seconds": 0.0551500000001397,
+      "pages": 4,
+      "total_elements": 34,
+      "types": {
+        "form": 30,
+        "figure": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\assessment1.pdf",
+      "size": 1384174,
+      "extract_seconds": 0.05373110000073211,
+      "pages": 4,
+      "total_elements": 34,
+      "types": {
+        "form": 30,
+        "figure": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Cover Letter.pdf",
+      "size": 28197,
+      "extract_seconds": 0.0031168000004981877,
+      "pages": 1,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\CPACC Certification Exam Purchase Confirmation.pdf",
+      "size": 220324,
+      "extract_seconds": 0.007198700001026737,
+      "pages": 2,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\CPACCBoK.pdf",
+      "size": 970459,
+      "extract_seconds": 0.08628829999906884,
+      "pages": 82,
+      "total_elements": 84,
+      "types": {
+        "figure": 84
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\CPWANovDec2024-Cert(24).pdf",
+      "size": 225886,
+      "extract_seconds": 0.00705510000079812,
+      "pages": 1,
+      "total_elements": 7,
+      "types": {
+        "figure": 7
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Daniel Resume.pdf",
+      "size": 118988,
+      "extract_seconds": 0.008852599999954691,
+      "pages": 2,
+      "total_elements": 2,
+      "types": {
+        "figure": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\DanielWestfall_CoverLetter.pdf",
+      "size": 73100,
+      "extract_seconds": 0.004350899998826208,
+      "pages": 1,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\DanielWestfall_Resume.pdf",
+      "size": 164552,
+      "extract_seconds": 0.007974100000865292,
+      "pages": 2,
+      "total_elements": 4,
+      "types": {
+        "figure": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\DanielWestfallResume.pdf",
+      "size": 146277,
+      "extract_seconds": 0.005495100000189268,
+      "pages": 2,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Document.pdf",
+      "size": 159752,
+      "extract_seconds": 0.006869300001199008,
+      "pages": 4,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\DW-Cover_Letter.pdf",
+      "size": 14996,
+      "extract_seconds": 0.004501200000959216,
+      "pages": 1,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\DWCoverLetter.pdf",
+      "size": 36561,
+      "extract_seconds": 0.0026859000008698786,
+      "pages": 1,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\edited_assessment (1).pdf",
+      "size": 1384177,
+      "extract_seconds": 0.06108449999919685,
+      "pages": 4,
+      "total_elements": 34,
+      "types": {
+        "form": 30,
+        "figure": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\edited_assessment (2).pdf",
+      "size": 1384484,
+      "extract_seconds": 0.0841824999988603,
+      "pages": 4,
+      "total_elements": 34,
+      "types": {
+        "form": 30,
+        "figure": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\edited_assessment.pdf",
+      "size": 1384146,
+      "extract_seconds": 0.06609390000085114,
+      "pages": 4,
+      "total_elements": 34,
+      "types": {
+        "form": 30,
+        "figure": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\edited_document (1).pdf",
+      "size": 1384249,
+      "extract_seconds": 0.06244200000037381,
+      "pages": 4,
+      "total_elements": 34,
+      "types": {
+        "form": 30,
+        "figure": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\edited_document.pdf",
+      "size": 1384224,
+      "extract_seconds": 0.06254420000004757,
+      "pages": 4,
+      "total_elements": 34,
+      "types": {
+        "form": 30,
+        "figure": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\EligibilityResultsNotice (1).pdf",
+      "size": 246931,
+      "extract_seconds": 0.01475140000002284,
+      "pages": 12,
+      "total_elements": 14,
+      "types": {
+        "figure": 14
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\EligibilityResultsNotice.pdf",
+      "size": 246931,
+      "extract_seconds": 0.01757540000107838,
+      "pages": 12,
+      "total_elements": 14,
+      "types": {
+        "figure": 14
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Ian DePriest Theatrical Resume.pdf",
+      "size": 88704,
+      "extract_seconds": 0.010601800000586081,
+      "pages": 1,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Intro_Transcript.pdf",
+      "size": 83994,
+      "extract_seconds": 0.005698900000425056,
+      "pages": 3,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Iris_Cover_Letter.pdf",
+      "size": 13573,
+      "extract_seconds": 0.0051950999986729585,
+      "pages": 1,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\IrisWestfallCoverLetter.pdf",
+      "size": 31671,
+      "extract_seconds": 0.006459499998527463,
+      "pages": 1,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\ISO_32000-2-2020_sponsored.pdf",
+      "size": 15534879,
+      "extract_seconds": 2.2750207999997656,
+      "pages": 1003,
+      "total_elements": 208,
+      "types": {
+        "figure": 208
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\ISO_TS_32001-2022_sponsored.pdf",
+      "size": 914585,
+      "extract_seconds": 0.08317170000009355,
+      "pages": 13,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\ISO_TS_32002-2022_sponsored.pdf",
+      "size": 945526,
+      "extract_seconds": 0.04068820000065898,
+      "pages": 13,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\ISO_TS_32003-2023_sponsored.pdf",
+      "size": 1491575,
+      "extract_seconds": 0.03235520000089309,
+      "pages": 13,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\IW Resume 012325.pdf",
+      "size": 252489,
+      "extract_seconds": 0.007618699999511591,
+      "pages": 2,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\IW Resume 030625.pdf",
+      "size": 631690,
+      "extract_seconds": 0.008829200000036508,
+      "pages": 3,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\IW Resume 121624.pdf",
+      "size": 261011,
+      "extract_seconds": 0.006785800000216113,
+      "pages": 3,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\IW Resume 122024.pdf",
+      "size": 527512,
+      "extract_seconds": 0.008712200000445591,
+      "pages": 3,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Letter (1).pdf",
+      "size": 39262,
+      "extract_seconds": 0.0035884999997506384,
+      "pages": 2,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Letter (2).pdf",
+      "size": 40474,
+      "extract_seconds": 0.0036796999993384816,
+      "pages": 2,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Letter (3).pdf",
+      "size": 27603,
+      "extract_seconds": 0.003378100000190898,
+      "pages": 1,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\mercedes-gla-suv-2013-x156-operators-manual-1.pdf",
+      "size": 11476602,
+      "extract_seconds": 0.4570592999989458,
+      "pages": 377,
+      "total_elements": 293,
+      "types": {
+        "figure": 293
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Mount Adapter for Praktica manual (1).pdf",
+      "size": 1228567,
+      "extract_seconds": 0.013641200001075049,
+      "pages": 1,
+      "total_elements": 3,
+      "types": {
+        "figure": 3
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Mount Adapter for Praktica manual.pdf",
+      "size": 1228567,
+      "extract_seconds": 0.012999599999602651,
+      "pages": 1,
+      "total_elements": 3,
+      "types": {
+        "figure": 3
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Parking Pass CPACC.PDF",
+      "size": 122763,
+      "extract_seconds": 0.005568499998844345,
+      "pages": 1,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\Soomo.pdf",
+      "size": 27396,
+      "extract_seconds": 0.0028203000001667533,
+      "pages": 1,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\St._Patrick's_Day_Parade (Orff Score).pdf",
+      "size": 99674,
+      "extract_seconds": 0.011403399999835528,
+      "pages": 8,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\test_combined.pdf",
+      "size": 33615,
+      "extract_seconds": 0.003546599999026512,
+      "pages": 1,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\test_image_only.pdf",
+      "size": 123506,
+      "extract_seconds": 0.005289300001095398,
+      "pages": 1,
+      "total_elements": 1,
+      "types": {
+        "figure": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\test_metadata_only.pdf",
+      "size": 565,
+      "extract_seconds": 0.009574499999871477,
+      "pages": 1,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\tjadj.pdf",
+      "size": 1384499,
+      "extract_seconds": 0.09552150000126858,
+      "pages": 4,
+      "total_elements": 34,
+      "types": {
+        "form": 30,
+        "figure": 4
+      }
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\WAS Study Guide.pdf",
+      "size": 82101,
+      "extract_seconds": 0.00730440000006638,
+      "pages": 5,
+      "total_elements": 0,
+      "types": {}
+    },
+    {
+      "path": "C:\\Users\\clean\\Desktop\\upgrade\\WAS_Certification_FInal_2020_FINAL.pdf",
+      "size": 907251,
+      "extract_seconds": 0.19556109999939508,
+      "pages": 42,
+      "total_elements": 43,
+      "types": {
+        "figure": 43
+      }
+    }
+  ]
+}

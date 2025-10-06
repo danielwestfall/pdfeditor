@@ -1,0 +1,11 @@
+{
+  "font_size": 17,
+  "metadata_templates": {
+    "Government Document (Copy)": {
+      "dc:creator": "U.S. Government",
+      "dc:subject": "Government, Public Information",
+      "pdf:Keywords": "government, public, official",
+      "Lang": "en-US"
+    }
+  }
+}
